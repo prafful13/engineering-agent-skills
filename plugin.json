@@ -1,0 +1,13 @@
+{
+  "name": "engineering-agent-skills",
+  "displayName": "Engineering Agent Skills",
+  "description": "Reusable Staff/Principal engineering standards, project setup rules, and agent skills for Distinguished-level code review, Karpathy coding discipline, systematic debugging, TDD, verification, Go/k3s/Bazel/OTel infrastructure, GitHub Actions CI/CD, Staff design docs, product management, financial dashboard UX, and OSS launches.",
+  "version": "0.1.0",
+  "author": "Prafful Mehrotra",
+  "suggestedPrompts": [
+    "Review this diff using the distinguished-code-review skill",
+    "Think like a Principal PM (staff-product-manager) and create an outcome-driven roadmap or 1-pager PRD",
+    "Debug this failure using systematic-debugging and fix it with TDD",
+    "Draft a Staff-level RFC using staff-design-doc with SLA and capacity modeling"
+  ]
+}
