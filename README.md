@@ -21,7 +21,7 @@ Or drop any individual `skills/<name>/SKILL.md` into `.claude/skills/` or `.agen
 | Skill | Purpose |
 | --- | --- |
 | [`distinguished-code-review`](skills/distinguished-code-review/SKILL.md) | Distinguished / Principal Engineer-level code review rubric and workflow covering architectural integrity, concurrency and distributed failure modes, performance, security, observability, testability, and disciplined review reception. Use when reviewing PRs, auditing diffs before merge, or responding to code review feedback. |
-| [`financial-dashboard-ux`](skills/financial-dashboard-ux/SKILL.md) | >- |
+| [`financial-dashboard-ux`](skills/financial-dashboard-ux/SKILL.md) | Production-grade UI/UX design system, component grammar, and frontend architecture for personal finance, portfolio intelligence, cashflow/spending Sankeys, data hygiene, and market pulse dashboards. |
 | [`github-actions-ci-patterns`](skills/github-actions-ci-patterns/SKILL.md) | Production-grade GitHub Actions CI/CD workflow patterns with uv, ruff, pytest, Docker BuildKit layer caching, and least-privilege permissions. |
 | [`go-infra-engineering`](skills/go-infra-engineering/SKILL.md) | Idiomatic production Go engineering standards for backend services, distributed systems, Kubernetes controllers (client-go), gRPC, and OpenTelemetry instrumentation. |
 | [`k3s-bazel-devex`](skills/k3s-bazel-devex/SKILL.md) | Standard patterns for building local-first Kubernetes (k3s) services with Bazel, uv/Python, Sealed Secrets, and macOS Keychain integration. |
