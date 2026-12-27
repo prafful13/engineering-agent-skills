@@ -16,18 +16,19 @@ ln -s "$(pwd)/engineering-agent-skills" ~/.gemini/config/plugins/engineering-age
 
 Or drop any individual `skills/<name>/SKILL.md` into `.claude/skills/` or `.agents/skills/`.
 
-## Included Skills (15)
+## Included Skills (16)
 
 | Skill | Purpose |
 | --- | --- |
 | [`distinguished-code-review`](skills/distinguished-code-review/SKILL.md) | Distinguished / Principal Engineer-level code review rubric and workflow covering architectural integrity, concurrency and distributed failure modes, performance, security, observability, testability, and disciplined review reception. Use when reviewing PRs, auditing diffs before merge, or responding to code review feedback. |
-| [`financial-dashboard-ux`](skills/financial-dashboard-ux/SKILL.md) | Production-grade UI/UX design system, component grammar, and frontend architecture for personal finance, portfolio intelligence, cashflow/spending Sankeys, data hygiene, and market pulse dashboards. |
+| [`financial-dashboard-ux`](skills/financial-dashboard-ux/SKILL.md) | Production-grade UI/UX design system, component grammar, and frontend architecture for personal finance, portfolio intelligence, cashflow/spending Sankeys, data hygiene, and market pulse dashboards. Use when designing, scaffolding, auditing, or refactoring any financial or data-dense web dashboard. |
 | [`github-actions-ci-patterns`](skills/github-actions-ci-patterns/SKILL.md) | Production-grade GitHub Actions CI/CD workflow patterns with uv, ruff, pytest, Docker BuildKit layer caching, and least-privilege permissions. |
 | [`go-infra-engineering`](skills/go-infra-engineering/SKILL.md) | Idiomatic production Go engineering standards for backend services, distributed systems, Kubernetes controllers (client-go), gRPC, and OpenTelemetry instrumentation. |
 | [`k3s-bazel-devex`](skills/k3s-bazel-devex/SKILL.md) | Standard patterns for building local-first Kubernetes (k3s) services with Bazel, uv/Python, Sealed Secrets, and macOS Keychain integration. |
 | [`karpathy-coding-guidelines`](skills/karpathy-coding-guidelines/SKILL.md) | Andrej Karpathy's four behavioral disciplines for coding agents—Think Before Coding, Simplicity First, Surgical Changes, and Goal-Driven Execution. Use before implementing features, bugfixes, or refactors to avoid over-engineering, silent assumptions, and scope creep. |
 | [`oss-repo-launch-playbook`](skills/oss-repo-launch-playbook/SKILL.md) | End-to-end checklist for packaging, hardening, documenting, and launching high-signal open-source infrastructure repositories with zero-friction adoption, PyPI/GHCR/Marketplace publishing, and pre-publish PII/secrets hygiene. |
 | [`otel-observability-stack`](skills/otel-observability-stack/SKILL.md) | Patterns for instrumenting Python/Go/Java services with OpenTelemetry traces and metrics, synthetic network probing, and Grafana dashboards. |
+| [`public-profile-auditor`](skills/public-profile-auditor/SKILL.md) | End-to-end audit workflow for public engineering presence across GitHub, LinkedIn, personal portfolio sites, PyPI/GHCR/Marketplace registries, and upstream PRs—checking secrets/PII hygiene, broken links/rendering, CI health, and cross-surface consistency. Use before job searches, OSS launches, or periodic profile hygiene checks. |
 | [`staff-design-doc`](skills/staff-design-doc/SKILL.md) | Template and review rubric for writing Staff/Principal-grade architecture RFCs, design docs, and migration plans with SLA/capacity modeling. |
 | [`staff-interview-coach`](skills/staff-interview-coach/SKILL.md) | Structured Staff/Sr. Staff (ICT5/ICT6, L6+) mock interview and whiteboard-defense rubric covering resume deep-dives, Core Infrastructure system design, Go/Java/Python concurrency, and behavioral leadership. |
 | [`staff-product-manager`](skills/staff-product-manager/SKILL.md) | Top-tech Principal / Staff Product Manager operating framework synthesizing Marty Cagan (4 Product Risks, outcome roadmaps), Shreyas Doshi (LNO framework, Pre-Mortems, opportunity cost), Amazon PR/FAQ, and Basecamp Shaped Specs. Use when creating product roadmaps, writing PRDs/1-pagers, prioritizing backlogs, auditing product strategy, or running pre-mortems. |
